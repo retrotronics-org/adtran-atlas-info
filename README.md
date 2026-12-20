@@ -1,3 +1,5 @@
+(NOTE: This repository is mostly a container for AI assisted research and most of the content within is generated and managed by AI)
+
 # ADTRAN ATLAS home lab and hardware research
 
 Independent hardware, firmware, protocol and software reverse engineering of the **ADTRAN ATLAS** family, including the ATLAS 800-series platform and its expansion modules.
